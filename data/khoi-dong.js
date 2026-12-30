@@ -1,0 +1,16 @@
+// Một câu hỏi nhanh cho mỗi chủ đề. dung = vị trí đáp án đúng, đếm từ 0.
+window.KHOI_DONG = {
+  c01: { hoi: "“Trời cứ mưa!” Từ “cứ” thêm phần nghĩa nào?", chon: ["Thông tin mới, kiểm chứng đúng sai được", "Thái độ bực dọc của người nói", "Quan hệ giữa chủ ngữ và vị ngữ"], dung: 1, vi: "“Trời mưa” và “Trời cứ mưa” miêu tả cùng một sự việc. Phần thêm vào là thái độ của người nói, thuộc dụng học." },
+  c02: { hoi: "Nam nói với Lan: “Cô bảo cậu bảo Tuấn nộp vở.” Ai là đích ngôn?", chon: ["Tuấn", "Lan", "Cô giáo"], dung: 0, vi: "Tuấn là người nhận thật sự. Lan chỉ là tiếp ngôn, cô giáo là chủ ngôn, Nam là thuyết ngôn." },
+  c03: { hoi: "“Con mèo nhà bên cạnh” chiếu vật bằng cách nào?", chon: ["Tên riêng", "Chỉ xuất", "Miêu tả xác định"], dung: 2, vi: "Tên chung “mèo” ghép với yếu tố phụ “nhà bên cạnh” để tách con mèo này khỏi những con khác." },
+  c04: { hoi: "Giấy dán cửa ghi: “Tiếng nữa tớ về.” Thiếu gì nên khó hiểu?", chon: ["Thời điểm viết giấy", "Động từ ngữ vi", "Từ để hỏi"], dung: 0, vi: "“Tiếng nữa” tính từ lúc viết. Không biết mốc “bây giờ” thì không biết mấy giờ người viết về." },
+  c05: { hoi: "Câu nào là phát ngôn ngữ vi hứa?", chon: ["“Nó hứa sẽ giúp anh.”", "“Tôi hứa sẽ giúp anh.”", "“Hôm qua tôi hứa sẽ giúp anh.”"], dung: 1, vi: "Động từ ngữ vi phải ở ngôi thứ nhất, thời hiện tại. Hai câu còn lại chỉ kể về một lời hứa." },
+  c06: { hoi: "“Tối nay bố đưa con đi xem phim.” Thuộc nhóm nào của Searle?", chon: ["Điều khiển", "Tuyên bố", "Cam kết"], dung: 2, vi: "Người nói tự ràng buộc mình vào một hành động tương lai, nên là cam kết." },
+  c07: { hoi: "21:55, nhân viên nói với khách: “Quán em mười giờ nghỉ ạ.” Hành vi gián tiếp là gì?", chon: ["Đề nghị khách ra về", "Hỏi giờ khách", "Mời khách gọi thêm món"], dung: 0, vi: "Trực tiếp là thông báo. Nói đúng lúc sắp đóng cửa, với khách còn ngồi, nên được hiểu là đề nghị ra về." },
+  c08: { hoi: "“Mới 8 giờ thôi.” dẫn tới kết luận nào?", chon: ["Nhanh lên", "Cứ từ từ", "Muộn mất rồi"], dung: 1, vi: "Tác tử “mới… thôi” hướng về “còn sớm”. Đổi thành “đã 8 giờ rồi” thì kết luận đảo lại." },
+  c09: { hoi: "– Bài thuyết trình của tớ thế nào? – Slide có font chữ đẹp đấy. Lời đáp phạm phương châm nào?", chon: ["Cách thức", "Chất", "Lượng"], dung: 2, vi: "Người hỏi cần đánh giá cả bài, người đáp chỉ khen font chữ. Thiếu tin có chủ ý, hàm ngôn là nội dung chưa tốt." },
+  c10: { hoi: "Sai khiến ai đó chủ yếu đe dọa thể diện nào của họ?", chon: ["Thể diện âm tính", "Thể diện dương tính", "Không đe dọa gì"], dung: 0, vi: "Thể diện âm tính là nhu cầu được tự do, không bị áp đặt. Sai khiến là áp đặt." },
+  c11: { hoi: "“Đi xem phim không?” Lời đáp nào thuộc loại được ưa thích?", chon: ["Im lặng", "“Ừ, đi!”", "“Ờ… để tớ xem đã.”"], dung: 1, vi: "Với lời rủ, chấp thuận là lời đáp được chờ đợi, nên thường ngắn và nhanh." },
+  c12: { hoi: "Đơn vị nào nhỏ nhất trong cấu trúc hội thoại?", chon: ["Tham thoại", "Cặp thoại", "Hành vi ngôn ngữ"], dung: 2, vi: "Thứ tự từ lớn đến nhỏ: cuộc thoại, đoạn thoại, cặp thoại, tham thoại, hành vi ngôn ngữ." },
+  c13: { hoi: "“Lan bỏ thói thức khuya rồi.” Phủ định câu này thì điều gì vẫn còn nguyên?", chon: ["Trước đây Lan hay thức khuya", "Nay Lan không thức khuya nữa", "Lan khỏe ra"], dung: 0, vi: "“Lan chưa bỏ được thói thức khuya” vẫn cho biết Lan từng thức khuya. Đó là tiền giả định." }
+};
